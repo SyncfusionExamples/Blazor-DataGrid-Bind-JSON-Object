@@ -1,7 +1,5 @@
 ﻿@page "/"
 
-@using Microsoft.JSInterop
-@using Newtonsoft.Json
 @using System.Text.Json
 
 <SfGrid DataSource="@model" AllowPaging="true">
@@ -22,5 +20,3 @@
         this.model= System.Text.Json.JsonSerializer.Deserialize<List<GridData>>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
     }
 }
-
-
